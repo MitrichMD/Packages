@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Packages</string>
+    <string name="application_icon">Application icon</string>
+    <string name="error_calculating_checksum">Error calculating checksum</string>
+    <string name="screen_transition">screen_transition</string>
+    <string name="go_back">Go back</string>
+    <string name="launch_application">Launch application</string>
+    <string name="back">Back</string>
+    <string name="launch">Launch</string>
+    <string name="calculating">Calculating…</string>
+    <string name="pack">Package:\n</string>
+    <string name="sha_256">SHA-256:\n</string>
+    <string name="version">"Version: "</string>
+</resources>
