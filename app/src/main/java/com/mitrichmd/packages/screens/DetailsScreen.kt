@@ -79,12 +79,12 @@ fun DetailsScreen(
                 Spacer(modifier = Modifier.padding(12.dp))
                 Text(
                     text = newApk.appLabel,
-                    fontSize = 24.sp,
+                    fontSize = 28.sp,
                     modifier = Modifier.padding(bottom = 12.dp)
                 )
                 Text(
                     text = stringResource(R.string.version) + "${newApk.versionName}",
-                    fontSize = 18.sp,
+                    fontSize = 20.sp,
                     modifier = Modifier.padding(bottom = 12.dp)
                 )
             }
@@ -94,13 +94,13 @@ fun DetailsScreen(
             ) {
                 Text(
                     text = stringResource(R.string.pack) + newApk.packageName,
-                    fontSize = 18.sp,
+                    fontSize = 20.sp,
                     modifier = Modifier.padding(bottom = 12.dp)
                 )
                 Text(
                     text = stringResource(R.string.sha_256) +
                             (newApk.sha256Hex ?: stringResource(R.string.calculating)),
-                    fontSize = 18.sp
+                    fontSize = 20.sp
                 )
             }
             Spacer(modifier = Modifier.padding(16.dp))
@@ -120,7 +120,7 @@ fun DetailsScreen(
                     Spacer(modifier = Modifier.padding(12.dp))
                     Text(
                         text = stringResource(R.string.back),
-                        fontSize = 18.sp
+                        fontSize = 20.sp
                     )
                 }
                 apk.launchIntent?.let {
@@ -131,7 +131,7 @@ fun DetailsScreen(
                     ) {
                         Text(
                             text = stringResource(R.string.launch),
-                            fontSize = 18.sp
+                            fontSize = 20.sp
                         )
                         Spacer(modifier = Modifier.padding(12.dp))
                         Icon(

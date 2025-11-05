@@ -51,21 +51,17 @@ fun MainScreen() {
         },
         label = stringResource(R.string.screen_transition)
     ) { apk ->
-        when {
-            apk == null -> {
-                ExploreScreen(
+        if (apk == null) {
+            ExploreScreen(
                     apks = apks,
                     onItemClick = { selectedApk = it },
                     listState = listState
                 )
-            }
-
-            else -> {
-                DetailsScreen(
+        } else {
+            DetailsScreen(
                     apk = apk,
                     onBackClick = { selectedApk = null }
                 )
-            }
         }
     }
 }

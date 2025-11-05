@@ -19,6 +19,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.google.accompanist.drawablepainter.DrawablePainter
@@ -63,7 +64,9 @@ fun ExploreScreen(
                             .weight(1f)
                             .wrapContentHeight(),
                         text = apk.appLabel,
-                        fontSize = 20.sp
+                        fontSize = 20.sp,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
                     )
                     Text(
                         modifier = Modifier.wrapContentHeight(),
